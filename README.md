@@ -314,4 +314,11 @@ The repository contains no wallet signing, private keys, custody, transaction
 broadcast, bridge execution, DEX liquidity, payment credit, Pix integration,
 asset issuance, DvP/PvP settlement or regulatory connectivity.
 
-No license is granted yet. Copyright © Bloch Inc.
+## License
+
+Copyright (C) 2026 Bloch Inc. This workspace is free software under the GNU
+Affero General Public License, version 3 or (at your option) any later version
+(AGPL-3.0-or-later). `LICENSE` has the text and `NOTICE` the details. Earlier
+versions of this repository were published with no licence granted; this one
+and later ones are under the licence above. No right to use the names, logos or
+marks of the project is granted.

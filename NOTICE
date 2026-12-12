@@ -1,0 +1,20 @@
+Bloch Products
+Copyright (C) 2026 Bloch Inc.
+
+This program is free software: you can redistribute it and/or modify it under the terms of the GNU Affero
+General Public License as published by the Free Software Foundation, either version 3 of the License, or (at
+your option) any later version (AGPL-3.0-or-later). This program is distributed in the hope that it will be
+useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A
+PARTICULAR PURPOSE. See the GNU Affero General Public License for more details. Its full text is in LICENSE.
+
+A file that carries its own licence identifier line ("SPDX-License-Identifier: ...") is governed by that line.
+A file without one is covered by this notice.
+
+Excepted paths: none in this repository. Everything in it was written for this project. The third-party crates
+named in Cargo.lock are downloaded when the workspace is built, each under its own licence; none of them is
+copied into this repository.
+
+This notice governs this version of the repository and later ones. Versions published earlier under other terms
+remain available under those terms; the earlier versions of this repository were published with no licence
+granted. Terms other than the ones stated here come only from Bloch Inc., in writing. No right to use the names,
+logos or marks of the project is granted.
